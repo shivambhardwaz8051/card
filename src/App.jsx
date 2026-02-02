@@ -24,7 +24,7 @@ export default class App extends Component {
               <CourseCard data = {data} />
             ))}
           </div>
-          <div className='footer'>Copyright @2026. All Rights Reserved. Nishant KLU</div>
+          <div className='footer'>Copyright @2026. All Rights Reserved. Shivam KLU</div>
         </div>
       </div>
     )
